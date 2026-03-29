@@ -1,10 +1,12 @@
 {
   "name": "@adrianproscinski/strapi-translations-pl",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Polish (pl) admin UI translations for Strapi v5",
   "main": "index.js",
+  "types": "index.d.ts",
   "files": [
     "index.js",
+    "index.d.ts",
     "pl.json"
   ],
   "keywords": [
@@ -15,6 +17,14 @@
     "pl",
     "i18n"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/proscinski2k/strapi-translations-pl"
+  },
+  "bugs": {
+    "url": "https://github.com/proscinski2k/strapi-translations-pl/issues"
+  },
+  "homepage": "https://github.com/proscinski2k/strapi-translations-pl#readme",
   "author": "Adrian Prościński",
   "license": "MIT",
   "peerDependencies": {

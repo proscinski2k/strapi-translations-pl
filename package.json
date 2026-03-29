@@ -1,0 +1,23 @@
+{
+  "name": "@adrianproscinski/strapi-translations-pl",
+  "version": "1.0.0",
+  "description": "Polish (pl) admin UI translations for Strapi v5",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "pl.json"
+  ],
+  "keywords": [
+    "strapi",
+    "strapi-admin",
+    "translations",
+    "polish",
+    "pl",
+    "i18n"
+  ],
+  "author": "Adrian Prościński",
+  "license": "MIT",
+  "peerDependencies": {
+    "@strapi/strapi": "^5.0.0"
+  }
+}

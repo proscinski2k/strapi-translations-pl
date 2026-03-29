@@ -1,6 +1,6 @@
 {
   "name": "@adrianproscinski/strapi-translations-pl",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Polish (pl) admin UI translations for Strapi v5",
   "main": "index.js",
   "types": "index.d.ts",

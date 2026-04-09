@@ -931,6 +931,17 @@
   "notification.warning.title": "Ostrzeżenie:",
 
   "or": "LUB",
+
+  "relation.add": "Dodaj lub utwórz relację",
+  "relation.create": "Utwórz relację",
+  "relation.disconnect": "Usuń",
+  "relation.error-adding-relation": "Wystąpił błąd podczas próby dodania relacji.",
+  "relation.isLoading": "Trwa ładowanie relacji",
+  "relation.loadMore": "Wczytaj więcej",
+  "relation.notAvailable": "Brak dostępnych relacji",
+  "relation.publicationState.draft": "Szkic",
+  "relation.publicationState.published": "Opublikowane",
+
   "request.error.model.unknown": "Ten model nie istnieje",
   "skipToContent": "Przejdź do treści",
   "submit": "Wyślij"
